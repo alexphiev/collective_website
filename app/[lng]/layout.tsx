@@ -3,6 +3,7 @@ import { ThemeProvider } from '@/components/layout/theme-provider'
 import { Toaster } from '@/components/ui/toaster'
 import { cn } from '@/lib/utils'
 import { SpeedInsights } from '@vercel/speed-insights/next'
+import { Analytics } from '@vercel/analytics/next'
 import { dir } from 'i18next'
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
@@ -174,6 +175,7 @@ export default async function RootLayout(
             {children}
             <Toaster />
             <SpeedInsights />
+            <Analytics />
           </ThemeProvider>
         </CookiesProvider>
       </body>
